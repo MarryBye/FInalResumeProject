@@ -1,0 +1,7 @@
+{% extends 'base/base.html' %}
+
+{% block content %}
+    <h3>{{ post_data.title }} | {{ post_data.tag }}</h3>
+    <p>{{ post_data.description }}</p>
+    <p>By {{ post_data.created_by }}</p>
+{% endblock %}
